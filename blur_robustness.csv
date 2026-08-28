@@ -1,0 +1,5 @@
+Condition,Logistic Regression,SVM (RBF Kernel),Random Forest,KNN (k=5),Decision Tree
+Clean,99.17,95.83,100.0,91.11,99.44
+Mild Blur,99.72,98.61,100.0,87.78,95.28
+Moderate Blur,98.89,92.22,93.61,84.72,71.11
+Severe Blur,88.61,76.67,71.67,79.17,35.83

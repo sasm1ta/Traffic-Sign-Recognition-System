@@ -1,0 +1,11 @@
+============================================================================
+SUMMARY OF FINDINGS
+============================================================================
+Best clean-data accuracy       : Random Forest (100.00%)
+Most robust under degradation  : Random Forest (avg drop 20.40 pts)
+Least robust under degradation : SVM (RBF Kernel) (avg drop 46.00 pts)
+
+Averaged across all 5 algorithms, LOW-LIGHT degradation causes the larger accuracy drop
+(mean drop: blur = 12.19 pts, low-light = 60.69 pts).
+============================================================================
+Total pipeline runtime: 48.6s

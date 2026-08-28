@@ -1,0 +1,5 @@
+Condition,Logistic Regression,SVM (RBF Kernel),Random Forest,KNN (k=5),Decision Tree
+Clean,99.17,95.83,100.0,91.11,99.44
+Mild Low-Light,40.28,14.72,87.78,21.94,87.22
+Moderate Low-Light,9.17,8.33,83.06,10.56,79.44
+Severe Low-Light,8.33,8.33,41.39,8.33,37.5

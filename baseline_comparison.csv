@@ -1,0 +1,6 @@
+Algorithm,Train Time (s),Clean Test Accuracy,Accuracy (%)
+Logistic Regression,0.24,0.9916666666666667,99.17
+SVM (RBF Kernel),0.73,0.9583333333333334,95.83
+Random Forest,3.472,1.0,100.0
+KNN (k=5),0.003,0.9111111111111111,91.11
+Decision Tree,0.93,0.9944444444444445,99.44

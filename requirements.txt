@@ -1,0 +1,17 @@
+numpy
+pandas
+matplotlib
+seaborn
+opencv-python
+scikit-image
+scikit-learn
+Pillow
+joblib
+streamlit
+
+# Only needed to open/run the notebook version
+jupyter
+notebook
+nbformat
+nbclient
+ipykernel

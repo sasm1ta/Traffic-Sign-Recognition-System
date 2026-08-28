@@ -1,0 +1,6 @@
+,0
+Random Forest,20.4
+Decision Tree,31.68
+Logistic Regression,41.7
+KNN (k=5),42.35
+SVM (RBF Kernel),46.0

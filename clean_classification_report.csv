@@ -1,0 +1,16 @@
+,precision,recall,f1-score,support
+Stop,1.0,1.0,1.0,30.0
+Speed Limit 30,1.0,1.0,1.0,30.0
+Speed Limit 60,1.0,1.0,1.0,30.0
+Speed Limit 90,1.0,1.0,1.0,30.0
+No Entry,1.0,1.0,1.0,30.0
+Yield,1.0,1.0,1.0,30.0
+No Parking,1.0,1.0,1.0,30.0
+Pedestrian Crossing,1.0,1.0,1.0,30.0
+Turn Right Ahead,1.0,1.0,1.0,30.0
+Turn Left Ahead,1.0,1.0,1.0,30.0
+Priority Road,1.0,1.0,1.0,30.0
+Roundabout,1.0,1.0,1.0,30.0
+accuracy,1.0,1.0,1.0,1.0
+macro avg,1.0,1.0,1.0,360.0
+weighted avg,1.0,1.0,1.0,360.0
